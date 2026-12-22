@@ -1,0 +1,70 @@
+/* SPDX-FileCopyrightText: 2026 Ajuntament de Rubí
+   SPDX-License-Identifier: EUPL-1.2 */
+/* Tokens visuals, alineats amb el portal eleccions.rubi.cat */
+:root {
+  --color-red: #da291c;
+  --color-red-dark: #901b13;
+  --color-red-light: #fbe4e1;
+  --color-ok-dark: #1e7e34;
+  --color-ok-light: #e6f4ea;
+  --color-pending-dark: #8a5a00;
+  --color-pending-light: #fdf1dd;
+  --color-nd: #cfcfcf;
+  --color-white: #ffffff;
+  --color-bg: #fdfafb;
+  --color-text: #262223;
+  --color-text-muted: #5a5254;
+  --color-border: #e6d3d7;
+  --color-focus: #ffb400;
+  /* Barres de filtres (totes iguals a tota l'aplicació) */
+  --color-filtres-bg: #ffffff;
+  --color-filtres-border: #e6d3d7;
+  --color-filtres-text: #5a5254;
+  --color-camp-border: #d9c4c9;
+  --radius: 10px;
+  --shadow: 0 1px 4px rgba(30, 0, 8, 0.12);
+  --font-sans: "Segoe UI", Roboto, Arial, sans-serif;
+  --max-width: 1180px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+a { color: var(--color-red-dark); }
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-white);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.skip-link:focus { left: 1rem; }
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+}

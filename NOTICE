@@ -1,0 +1,112 @@
+ElecGestió — Ajuntament de Rubí
+https://github.com/ajrubi/elecgestio
+
+Copyright © 2026 Ajuntament de Rubí
+Llicenciat sota la EUPL v. 1.2 / Licenciado bajo la EUPL v. 1.2
+Licensed under the EUPL v. 1.2
+SPDX-License-Identifier: EUPL-1.2
+
+Text de la llicència / Texto de la licencia: fitxer LICENSE.
+Versions oficials en totes les llengües de la UE (incloent-hi el castellà),
+amb el mateix valor jurídic (art. 13 de la EUPL):
+https://eur-lex.europa.eu/eli/dec_impl/2017/863/oj
+
+
+===========================================================================
+CATALÀ
+===========================================================================
+
+1. Titularitat
+   L'Ajuntament de Rubí és el titular dels drets de propietat intel·lectual
+   d'aquest programari. El posa a disposició d'altres administracions
+   públiques i de qualsevol persona com a programari lliure, sota la
+   Llicència Pública de la Unió Europea (EUPL) v. 1.2.
+
+2. Programari lliure per sempre (clàusula copyleft, art. 5 EUPL)
+   Qualsevol persona o entitat que distribueixi o comuniqui aquest
+   programari, o una obra derivada, també si l'ofereix com a servei en
+   línia, ho ha de fer sota la mateixa llicència EUPL, posant-ne a
+   disposició el codi font, i no hi pot afegir condicions que restringeixin
+   la llicència. Per tant, ningú no se'n pot apropiar ni convertir-lo, ni
+   tampoc una versió modificada, en un producte tancat o privatiu.
+
+3. Reconeixement obligatori de l'autoria (art. 5 EUPL)
+   Cal conservar intactes aquest avís, els avisos de copyright i la
+   llicència, i incloure'n una còpia amb cada còpia que es distribueixi o
+   comuniqui. Les obres derivades han d'indicar de manera visible que
+   s'han modificat i la data de la modificació.
+
+4. Nom, escut i marques de l'Ajuntament
+   La llicència no autoritza a fer servir el nom, l'escut, els logotips ni
+   les marques de l'Ajuntament de Rubí, més enllà d'indicar l'origen del
+   programari. Una versió modificada no es pot presentar com a versió
+   oficial de l'Ajuntament de Rubí. Inclou les imatges de la carpeta
+   web/public (icona), que no es llicencien sota la EUPL.
+
+5. Comunicació de les modificacions (petició)
+   Us demanem que, si utilitzeu o modifiqueu aquest programari, ho
+   comuniqueu a l'Ajuntament de Rubí obrint una incidència (issue) o una
+   proposta de canvi (pull request) a:
+       https://github.com/ajrubi/elecgestio
+   Així podrem incorporar les millores i compartir-les amb tots els
+   ajuntaments. Aquesta comunicació és una petició de col·laboració i no
+   una condició de la llicència: la EUPL no admet condicions addicionals.
+
+6. Sense garantia
+   El programari es lliura "tal com és", sense cap garantia, en els termes
+   dels articles 7 i 8 de la EUPL.
+
+7. Components de tercers
+   - Les dependències de Python (api/pyproject.toml, api/uv.lock) i de
+     JavaScript (web/package.json, web/package-lock.json) es regeixen per
+     les seves pròpies llicències.
+
+
+===========================================================================
+CASTELLANO
+===========================================================================
+
+1. Titularidad
+   El Ayuntamiento de Rubí es el titular de los derechos de propiedad
+   intelectual de este software. Lo pone a disposición de otras
+   administraciones públicas y de cualquier persona como software libre,
+   bajo la Licencia Pública de la Unión Europea (EUPL) v. 1.2.
+
+2. Software libre para siempre (cláusula copyleft, art. 5 EUPL)
+   Cualquier persona o entidad que distribuya o comunique este software, o
+   una obra derivada, también si lo ofrece como servicio en línea, debe
+   hacerlo bajo la misma licencia EUPL, poniendo a disposición su código
+   fuente, y no puede añadir condiciones que restrinjan la licencia. Por
+   tanto, nadie puede apropiárselo ni convertirlo, ni tampoco una versión
+   modificada, en un producto cerrado o privativo.
+
+3. Reconocimiento obligatorio de la autoría (art. 5 EUPL)
+   Deben conservarse intactos este aviso, los avisos de copyright y la
+   licencia, e incluir una copia con cada copia que se distribuya o
+   comunique. Las obras derivadas deben indicar de forma visible que han
+   sido modificadas y la fecha de la modificación.
+
+4. Nombre, escudo y marcas del Ayuntamiento
+   La licencia no autoriza a usar el nombre, el escudo, los logotipos ni
+   las marcas del Ayuntamiento de Rubí, más allá de indicar el origen del
+   software. Una versión modificada no puede presentarse como versión
+   oficial del Ayuntamiento de Rubí. Incluye las imágenes de la carpeta
+   web/public (icono), que no se licencian bajo la EUPL.
+
+5. Comunicación de las modificaciones (petición)
+   Os pedimos que, si utilizáis o modificáis este software, lo comuniquéis
+   al Ayuntamiento de Rubí abriendo una incidencia (issue) o una propuesta
+   de cambio (pull request) en:
+       https://github.com/ajrubi/elecgestio
+   Así podremos incorporar las mejoras y compartirlas con todos los
+   ayuntamientos. Esta comunicación es una petición de colaboración y no
+   una condición de la licencia: la EUPL no admite condiciones adicionales.
+
+6. Sin garantía
+   El software se entrega "tal cual", sin ninguna garantía, en los
+   términos de los artículos 7 y 8 de la EUPL.
+
+7. Componentes de terceros
+   - Las dependencias de Python (api/pyproject.toml, api/uv.lock) y de
+     JavaScript (web/package.json, web/package-lock.json) se rigen por sus
+     propias licencias.

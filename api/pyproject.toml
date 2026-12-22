@@ -1,0 +1,51 @@
+[project]
+name = "elecgestio-api"
+version = "0.1.0"
+description = "ElecGestió — API de gestió de convocatòries electorals i escrutini (Ajuntament de Rubí)"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "sqlalchemy>=2.0.36",
+    "pymysql>=1.1.1",
+    "cryptography>=43",
+    "alembic>=1.14",
+    "pydantic-settings>=2.6",
+    "pyjwt>=2.10",
+    "tzdata>=2025.2",
+    "httpx>=0.28",
+    "openpyxl>=3.1.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "mysql: requires a MySQL server (ELECGESTIO_TEST_DB_URL)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "S", "UP"]
+ignore = ["S101"]
+
+[tool.ruff.lint.flake8-bugbear]
+# FastAPI dependency markers are meant to be used as argument defaults.
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query", "fastapi.params.Depends", "fastapi.params.Query"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "E501"]
+# DDL is built only from module constants (no external input).
+"migrations/**" = ["E501", "S608"]

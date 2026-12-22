@@ -1,0 +1,491 @@
+/* SPDX-FileCopyrightText: 2026 Ajuntament de Rubí
+   SPDX-License-Identifier: EUPL-1.2 */
+/* Back-office: formularis densos, taules i botons comuns a les pantalles d'administració. */
+
+.titol-pagina {
+  margin: 0 0 1rem;
+  color: var(--color-red-dark);
+}
+.subtitol {
+  margin: 1.5rem 0 0.5rem;
+  color: var(--color-red-dark);
+  font-size: 1.1rem;
+}
+.ajuda {
+  color: var(--color-text-muted);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+.barra .espai {
+  flex: 1;
+}
+
+.boto {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  color: var(--color-text);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.boto--principal {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: var(--color-white);
+}
+.boto--perill {
+  background: var(--color-red-dark);
+  border-color: var(--color-red-dark);
+  color: var(--color-white);
+}
+.boto--petit {
+  padding: 0.2rem 0.6rem;
+  font-size: 0.85rem;
+}
+.boto:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.taula-contenidor {
+  overflow-x: auto;
+}
+table.taula {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-white);
+  font-size: 0.95rem;
+}
+.taula caption {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.5rem 0;
+}
+.taula th,
+.taula td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  vertical-align: middle;
+}
+.taula th {
+  background: var(--color-bg);
+  font-weight: 600;
+}
+.taula td.num,
+.taula th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* Capçaleres ordenables (Convocatòries, llistes de l'escrutini): botó amb fletxa i aria-sort. */
+.ordena {
+  all: unset;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+  font-weight: 600;
+}
+.ordena:hover {
+  color: var(--color-red-dark);
+}
+.ordena:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.fletxa {
+  color: var(--color-text-muted);
+}
+th[aria-sort='ascending'] .fletxa,
+th[aria-sort='descending'] .fletxa {
+  color: var(--color-red-dark);
+}
+.taula tr.inactiva td {
+  color: var(--color-text-muted);
+}
+
+.formulari {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem 1rem;
+  align-items: end;
+}
+.formulari .ample {
+  grid-column: 1 / -1;
+}
+.camp {
+  display: grid;
+  gap: 0.25rem;
+}
+.camp label,
+.camp .etiqueta {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.camp input,
+.camp select,
+.camp textarea {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-white);
+  width: 100%;
+}
+.camp input[type='checkbox'] {
+  width: auto;
+}
+.camp--check {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.mostra-color {
+  display: inline-block;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  vertical-align: middle;
+  margin-right: 0.35rem;
+}
+
+.insignia {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+.insignia--PREPARACIO {
+  background: var(--color-pending-light);
+  color: var(--color-pending-dark);
+}
+.insignia--PROVES {
+  background: #e8eefc;
+  color: #22408a;
+}
+.insignia--OBERTA {
+  background: var(--color-ok-light);
+  color: var(--color-ok-dark);
+}
+.insignia--TANCADA {
+  background: #ececec;
+  color: #444;
+}
+.insignia--vigent {
+  background: var(--color-red-light);
+  color: var(--color-red-dark);
+}
+
+.pestanyes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.pestanyes button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  cursor: pointer;
+}
+.pestanyes button[aria-selected='true'] {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: var(--color-white);
+}
+
+.resum {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.resum div {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+}
+.resum dt {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+.resum dd {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-red-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.titol-pagina .insignia {
+  vertical-align: middle;
+  font-size: 0.85rem;
+}
+.insignia + .insignia {
+  margin-left: 0.35rem;
+}
+.taula td .boto + .boto {
+  margin-left: 0.3rem;
+}
+
+/* Text only for screen readers (table captions, action columns). */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ barres de filtres
+   Mateix aspecte a totes les pantalles: targeta blanca amb una franja vermella a l'esquerra,
+   etiquetes petites en majúscules, camps de la mateixa alçada i botons segmentats. */
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.1rem;
+  align-items: flex-end;
+  background: var(--color-filtres-bg);
+  border: 1px solid var(--color-filtres-border);
+  border-left: 4px solid var(--color-red-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.7rem 1rem 0.8rem;
+  margin: 0.75rem 0;
+}
+.filtres .camp {
+  gap: 0.25rem;
+}
+.filtres label,
+.filtres legend {
+  color: var(--color-filtres-text);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.filtres .camp--check label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9rem;
+}
+.filtres input:not([type='checkbox']):not([type='radio']),
+.filtres select {
+  height: 2.4rem;
+  padding: 0 0.6rem;
+  font: inherit;
+  background: var(--color-white);
+  border: 1px solid var(--color-camp-border);
+  border-radius: 8px;
+}
+.filtres input:focus,
+.filtres select:focus {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 1px;
+  border-color: var(--color-red-dark);
+}
+.filtres .camp--check {
+  align-self: center;
+}
+.filtres > .boto,
+.filtres .camp > .boto {
+  height: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-camp-border);
+  background: var(--color-white);
+  color: var(--color-red-dark);
+  font-weight: 600;
+}
+.filtres > .boto:hover,
+.filtres .camp > .boto:hover {
+  background: var(--color-red-dark);
+  border-color: var(--color-red-dark);
+  color: var(--color-white);
+}
+
+/* Botons segmentats (filtres d'estat): un grup amb vora i l'actiu ple. */
+.segmentat {
+  display: inline-flex;
+  border: 1px solid var(--color-camp-border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--color-white);
+  height: 2.4rem;
+}
+.segmentat button {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+.segmentat button + button {
+  border-left: 1px solid var(--color-camp-border);
+}
+.segmentat button:hover {
+  background: var(--color-red-light);
+}
+.segmentat button[aria-pressed='true'] {
+  background: var(--color-red-dark);
+  color: var(--color-white);
+}
+.segmentat button:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: -3px;
+}
+.segmentat__n {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+}
+.segmentat button[aria-pressed='true'] .segmentat__n {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--color-white);
+}
+
+/* ------------------------------------------------------------------ resum plegable (acordió) */
+.plegable {
+  margin: 0.75rem 0;
+}
+.plegable > summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+.plegable > summary::-webkit-details-marker {
+  display: none;
+}
+.plegable > summary::before {
+  content: '▸';
+  color: var(--color-red-dark);
+  transition: transform 0.15s;
+}
+.plegable[open] > summary::before {
+  transform: rotate(90deg);
+}
+.plegable > summary:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.plegable__titol {
+  font-weight: 700;
+}
+.plegable__resum {
+  color: var(--color-text-muted);
+}
+.plegable[open] .plegable__resum {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ navegació amb botons
+   Els enllaços de navegació són botons: «Torna a …» a dalt de cada pantalla i targetes
+   clicables a les pàgines d'inici. */
+.tornar {
+  margin: 0 0 0.75rem;
+}
+.boto--tornar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-red-dark);
+  border-color: var(--color-camp-border);
+  box-shadow: var(--shadow);
+}
+.boto--tornar:hover {
+  background: var(--color-red-dark);
+  border-color: var(--color-red-dark);
+  color: var(--color-white);
+}
+.boto__icona {
+  font-size: 1.1em;
+  line-height: 1;
+}
+.boto--principal:hover {
+  background: var(--color-red-dark);
+  border-color: var(--color-red-dark);
+}
+.targeta-enllac {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  height: 100%;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: var(--color-text);
+  border-left: 4px solid var(--color-red-dark);
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.targeta-enllac:hover {
+  box-shadow: 0 4px 14px rgba(30, 0, 8, 0.18);
+  transform: translateY(-2px);
+}
+.targeta-enllac__titol {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--color-red-dark);
+}
+.targeta-enllac p {
+  margin: 0;
+  color: var(--color-text-muted);
+  flex: 1;
+}
+.targeta-enllac__boto {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+}
+
+/* Camps numèrics sense fletxes d'increment: el número s'escriu amb el teclat. */
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Amb una finestra emergent oberta (fitxa de mesa), la pàgina de sota no es desplaça. */
+body.sense-scroll {
+  overflow: hidden;
+}

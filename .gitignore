@@ -1,0 +1,34 @@
+# Secrets: never commit real env files
+.env
+.env.*
+!.env.example
+
+# Legacy Access databases and any data dumps (personal data / credentials)
+*.mdb
+*.accdb
+mdb/
+dumps/
+data/
+*.sql.gz
+*.dump
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+web/test-results/
+web/playwright-report/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
